@@ -337,3 +337,10 @@ covers the whole-branch review, its single fix wave, and how you finish.
 | "Reviews slow the loop down" | The loop without reviews is just unverified churn. Reviews are the loop's brakes and steering. |
 | "Ledger bookkeeping is overhead" | The ledger is what survives compaction. Controllers without one have re-dispatched entire completed task sequences. |
 | "The implementer spawned its own reviewer — free extra assurance" | It's a duplicate seat reviewing the same diff; the task review is the gate. A worker-spawned reviewer is a defect to flag, not rigor. |
+
+## House adaptation — how lugas works
+
+- This skill's continuous execution is the house default: lugas gives an order once and expects it carried to completion. Never re-ask per task, per skill, or per tool.
+- Narration and the final report to lugas are brief and in casual Indonesian: what shipped, where (paths/commits), and what is still open. The ledger stays in the workspace; don't paste it into the report.
+- A subagent's "done" is a claim, not evidence. Before reporting completion to lugas, verify the end state from the diff and a fresh test run, per the review gates above.
+- The four stop conditions above are the only questions lugas gets mid-plan. An irreversible or destructive step gets one line of blast radius before it, in the same message that asks.
